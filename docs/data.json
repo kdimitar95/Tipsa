@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T12:56:43.394396+00:00",
+  "generated_at": "2026-12-25T12:49:11.544811+00:00",
   "last_update": {
-    "id": 103,
-    "ran_at": "2026-12-24 12:56:43",
+    "id": 104,
+    "ran_at": "2026-12-25 12:49:11",
     "leagues": "PL,PD,BL1,SA,FL1,CL",
     "matches_fetched": 852,
-    "predictions_made": 20,
+    "predictions_made": 21,
     "notes": ""
   },
   "leagues": {
@@ -431,6 +431,27 @@
       "best_scoreline": "1-1",
       "over_2_5_prob": 0.6445,
       "btts_prob": 0.6521,
+      "home_odds": null,
+      "draw_odds": null,
+      "away_odds": null,
+      "value_side": null,
+      "value_edge": null
+    },
+    {
+      "match_id": 560724,
+      "competition_code": "PL",
+      "competition_name": "Premier League",
+      "home_team": "Leeds United FC",
+      "away_team": "Everton FC",
+      "utc_date": "2027-01-01T20:00:00Z",
+      "home_win_prob": 0.6856,
+      "draw_prob": 0.2104,
+      "away_win_prob": 0.104,
+      "expected_home_goals": 1.84,
+      "expected_away_goals": 0.55,
+      "best_scoreline": "1-0",
+      "over_2_5_prob": 0.4295,
+      "btts_prob": 0.3579,
       "home_odds": null,
       "draw_odds": null,
       "away_odds": null,
